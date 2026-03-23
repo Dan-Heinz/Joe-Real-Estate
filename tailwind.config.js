@@ -1,0 +1,76 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  theme: {
+    extend: {
+      colors: {
+        "on-primary": "#ffffff",
+        "inverse-primary": "#9ed1bd",
+        "on-background": "#1a1c19",
+        "surface-container-high": "#e8e8e3",
+        "tertiary": "#3f2b0f",
+        "primary-fixed": "#baeed9",
+        "on-error": "#ffffff",
+        "on-secondary": "#ffffff",
+        "on-tertiary": "#ffffff",
+        "on-secondary-fixed-variant": "#354a53",
+        "on-tertiary-container": "#cdad88",
+        "surface-bright": "#fafaf5",
+        "error-container": "#ffdad6",
+        "surface": "#fafaf5",
+        "surface-container-lowest": "#ffffff",
+        "on-surface-variant": "#404945",
+        "on-primary-container": "#8abda9",
+        "surface-container-highest": "#e3e3de",
+        "primary": "#003629",
+        "inverse-surface": "#2f312e",
+        "primary-fixed-dim": "#9ed1bd",
+        "tertiary-fixed": "#ffddb6",
+        "secondary-container": "#cfe6f2",
+        "on-tertiary-fixed-variant": "#594325",
+        "on-surface": "#1a1c19",
+        "tertiary-fixed-dim": "#e2c19b",
+        "surface-container-low": "#f4f4ef",
+        "primary-container": "#1b4d3e",
+        "inverse-on-surface": "#f1f1ec",
+        "error": "#ba1a1a",
+        "on-secondary-fixed": "#071e27",
+        "secondary-fixed-dim": "#b4cad6",
+        "on-tertiary-fixed": "#291801",
+        "surface-dim": "#dadad5",
+        "on-error-container": "#93000a",
+        "secondary": "#4c616c",
+        "surface-tint": "#376757",
+        "outline-variant": "#c0c9c3",
+        "tertiary-container": "#574124",
+        "outline": "#707974",
+        "surface-container": "#eeeee9",
+        "on-secondary-container": "#526772",
+        "on-primary-fixed-variant": "#1d4f40",
+        "secondary-fixed": "#cfe6f2",
+        "on-primary-fixed": "#002117",
+        "surface-variant": "#e3e3de",
+        "background": "#fafaf5"
+      },
+      fontFamily: {
+        "headline": ["Manrope"],
+        "body": ["Inter"],
+        "label": ["Inter"]
+      },
+      borderRadius: {
+        "DEFAULT": "0.125rem",
+        "lg": "0.25rem",
+        "xl": "0.5rem",
+        "xxl": "0.75rem", // Renamed 'full' from code.html as 'xxl' to avoid collision
+        "full": "9999px"
+      },
+    },
+  },
+  plugins: [
+    require('@tailwindcss/forms'),
+    require('@tailwindcss/container-queries'),
+  ],
+}
