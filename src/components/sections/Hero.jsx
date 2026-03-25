@@ -18,7 +18,7 @@ const Hero = () => {
             Ready to Find <br/><span className="text-primary-fixed">Your Home?</span>
           </h1>
           <p className="text-xl md:text-2xl text-on-primary/90 font-light mb-12 max-w-lg leading-relaxed">
-            Curating the Lake Villa lifestyle through expert real estate editorial and local mastery.
+            Your trusted guide to buying and selling homes in Lake Villa and across Lake County, Illinois.
           </p>
           <div className="flex flex-col sm:flex-row gap-4">
             <a 

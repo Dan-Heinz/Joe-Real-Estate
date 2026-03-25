@@ -1,6 +1,14 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 
 const Regions = () => {
+  useEffect(() => {
+    document.title = "Joe Prindle | Lake Villa Real Estate | Lake County IL Homes";
+    const metaDesc = document.querySelector('meta[name="description"]');
+    if (metaDesc) {
+      metaDesc.setAttribute("content", "Explore Joe Prindle's real estate coverage areas across Lake County, IL — including Lake Villa, Lindenhurst, Antioch, and Round Lake.");
+    }
+  }, []);
+
   const regionalData = [
     {
       name: "Lake Villa",
