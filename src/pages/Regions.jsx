@@ -7,6 +7,13 @@ const Regions = () => {
     if (metaDesc) {
       metaDesc.setAttribute("content", "Explore Joe Prindle's real estate coverage areas across Lake County, IL — including Lake Villa, Lindenhurst, Antioch, and Round Lake.");
     }
+    let canon = document.querySelector('link[rel="canonical"]');
+    if (!canon) {
+      canon = document.createElement('link');
+      canon.rel = 'canonical';
+      document.head.appendChild(canon);
+    }
+    canon.setAttribute("href", "https://www.joeprindlerealestate.com/regions");
   }, []);
 
   const regionalData = [

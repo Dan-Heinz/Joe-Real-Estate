@@ -11,6 +11,13 @@ const Home = () => {
     if (metaDesc) {
       metaDesc.setAttribute("content", "Joe Prindle is a Lake County IL REALTOR® with 15+ years helping buyers and sellers in Lake Villa, Lindenhurst, Antioch, and Round Lake. Call 224-440-2100.");
     }
+    let canon = document.querySelector('link[rel="canonical"]');
+    if (!canon) {
+      canon = document.createElement('link');
+      canon.rel = 'canonical';
+      document.head.appendChild(canon);
+    }
+    canon.setAttribute("href", "https://www.joeprindlerealestate.com/");
   }, []);
 
   return (
