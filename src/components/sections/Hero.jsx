@@ -47,7 +47,7 @@ const Hero = () => {
                 View Properties
               </a>
               <Link
-                to="/regions"
+                to="/regions/"
                 className="inline-flex items-center justify-center gap-2 text-primary-fixed font-semibold text-base px-3 py-3 hover:underline"
               >
                 Explore Areas Served <ArrowForwardIcon className="w-4 h-4" />

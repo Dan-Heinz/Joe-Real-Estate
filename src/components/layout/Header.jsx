@@ -12,7 +12,7 @@ const Header = () => {
   }, [pathname, hash]);
 
   const isHome = pathname === '/' && !hash;
-  const isRegions = pathname === '/regions';
+  const isRegions = pathname === '/regions' || pathname === '/regions/';
 
   const navLinkClass = (active) =>
     active
@@ -36,7 +36,7 @@ const Header = () => {
           <Link className={navLinkClass(isHome)} to="/">
             Home
           </Link>
-          <Link className={navLinkClass(isRegions)} to="/regions">
+          <Link className={navLinkClass(isRegions)} to="/regions/">
             Areas Served
           </Link>
           <a
@@ -98,7 +98,7 @@ const Header = () => {
               className={`font-label py-2 transition-colors ${
                 isRegions ? 'text-primary font-semibold' : 'text-on-surface font-medium hover:text-primary'
               }`}
-              to="/regions"
+              to="/regions/"
               onClick={() => setMenuOpen(false)}
             >
               Areas Served

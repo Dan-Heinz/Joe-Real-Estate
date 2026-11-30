@@ -61,7 +61,7 @@ async function prerender() {
 
   const routesToPrerender = [
     { route: '/', metaKey: '/', output: path.join(distDir, 'index.html') },
-    { route: '/regions', metaKey: '/regions', output: path.join(distDir, 'regions', 'index.html') },
+    { route: '/regions/', metaKey: '/regions', output: path.join(distDir, 'regions', 'index.html') },
     { route: '/404', metaKey: '/404', output: path.join(distDir, '404.html') },
   ];
 

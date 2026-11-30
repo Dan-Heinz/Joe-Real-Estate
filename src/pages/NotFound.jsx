@@ -25,7 +25,7 @@ const NotFound = () => {
             Back to Home
           </Link>
           <Link
-            to="/regions"
+            to="/regions/"
             className="bg-surface-container text-primary px-8 py-4 rounded-xl font-bold text-base hover:bg-surface-container-high transition-colors"
           >
             Explore Areas Served

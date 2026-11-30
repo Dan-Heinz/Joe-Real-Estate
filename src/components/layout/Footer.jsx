@@ -89,22 +89,22 @@ const Footer = () => {
           <div className="space-y-4">
             <p className="text-primary font-bold text-sm uppercase tracking-wider">Lake County, IL</p>
             <ul className="space-y-2 text-sm text-on-surface/75">
-              <li><Link className="hover:text-primary transition-colors" to="/regions#lake-county">Lake Villa &amp; Lindenhurst</Link></li>
-              <li><Link className="hover:text-primary transition-colors" to="/regions#lake-county">Antioch &amp; Chain O&apos;Lakes</Link></li>
-              <li><Link className="hover:text-primary transition-colors" to="/regions#lake-county">Round Lake &amp; Fox Lake</Link></li>
-              <li><Link className="hover:text-primary transition-colors" to="/regions#lake-county">Grayslake &amp; Gurnee</Link></li>
-              <li><Link className="hover:text-primary transition-colors" to="/regions#lake-county">Libertyville, Wadsworth &amp; Wauconda</Link></li>
+              <li><Link className="hover:text-primary transition-colors" to="/regions/#lake-county">Lake Villa &amp; Lindenhurst</Link></li>
+              <li><Link className="hover:text-primary transition-colors" to="/regions/#lake-county">Antioch &amp; Chain O&apos;Lakes</Link></li>
+              <li><Link className="hover:text-primary transition-colors" to="/regions/#lake-county">Round Lake &amp; Fox Lake</Link></li>
+              <li><Link className="hover:text-primary transition-colors" to="/regions/#lake-county">Grayslake &amp; Gurnee</Link></li>
+              <li><Link className="hover:text-primary transition-colors" to="/regions/#lake-county">Libertyville, Wadsworth &amp; Wauconda</Link></li>
             </ul>
           </div>
 
           <div className="space-y-4">
             <p className="text-primary font-bold text-sm uppercase tracking-wider">Southeast Wisconsin</p>
             <ul className="space-y-2 text-sm text-on-surface/75">
-              <li><Link className="hover:text-primary transition-colors" to="/regions#southeast-wisconsin">Pleasant Prairie &amp; Kenosha</Link></li>
-              <li><Link className="hover:text-primary transition-colors" to="/regions#southeast-wisconsin">Twin Lakes &amp; Salem Lakes</Link></li>
-              <li><Link className="hover:text-primary transition-colors" to="/regions#southeast-wisconsin">Bristol &amp; Somers</Link></li>
-              <li><Link className="hover:text-primary transition-colors" to="/regions#southeast-wisconsin">Lake Geneva, Fontana &amp; Genoa City</Link></li>
-              <li><Link className="hover:text-primary transition-colors" to="/regions#southeast-wisconsin">Burlington, Mount Pleasant &amp; Racine</Link></li>
+              <li><Link className="hover:text-primary transition-colors" to="/regions/#southeast-wisconsin">Pleasant Prairie &amp; Kenosha</Link></li>
+              <li><Link className="hover:text-primary transition-colors" to="/regions/#southeast-wisconsin">Twin Lakes &amp; Salem Lakes</Link></li>
+              <li><Link className="hover:text-primary transition-colors" to="/regions/#southeast-wisconsin">Bristol &amp; Somers</Link></li>
+              <li><Link className="hover:text-primary transition-colors" to="/regions/#southeast-wisconsin">Lake Geneva, Fontana &amp; Genoa City</Link></li>
+              <li><Link className="hover:text-primary transition-colors" to="/regions/#southeast-wisconsin">Burlington, Mount Pleasant &amp; Racine</Link></li>
             </ul>
           </div>
 
@@ -116,7 +116,7 @@ const Footer = () => {
                   Property Search
                 </a>
               </li>
-              <li><Link className="hover:text-primary transition-colors" to="/regions">All Areas Served</Link></li>
+              <li><Link className="hover:text-primary transition-colors" to="/regions/">All Areas Served</Link></li>
               <li><Link className="hover:text-primary transition-colors" to="/#contact">Contact Joe</Link></li>
               <li>
                 <a className="hover:text-primary transition-colors" href="https://homesmart.com/privacy-policy/" target="_blank" rel="noopener noreferrer">

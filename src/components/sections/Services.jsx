@@ -16,7 +16,7 @@ const Services = () => {
       name: 'Lake County, IL',
       desc: "The heart of our operations — Lake Villa, Lindenhurst, Antioch, Chain O'Lakes, Round Lake, Fox Lake, Grayslake, Gurnee, Libertyville, Wadsworth, and Wauconda.",
       Icon: WaterIcon,
-      to: '/regions#lake-county',
+      to: '/regions/#lake-county',
       cta: 'Explore Lake County',
       featured: false,
     },
@@ -24,7 +24,7 @@ const Services = () => {
       name: 'Southeast Wisconsin',
       desc: 'Full border-region guidance across Kenosha County (Pleasant Prairie, Kenosha, Twin Lakes, Salem Lakes, Bristol, Somers), Walworth County (Lake Geneva, Genoa City, Fontana, Burlington), and Racine County.',
       Icon: MapIcon,
-      to: '/regions#southeast-wisconsin',
+      to: '/regions/#southeast-wisconsin',
       cta: 'Explore SE Wisconsin',
       featured: true,
     },
@@ -32,7 +32,7 @@ const Services = () => {
       name: 'McHenry County, IL',
       desc: 'Helping buyers and sellers across McHenry County find spacious homes, acreage, and scenic retreats with privacy, character, and value.',
       Icon: LandscapeIcon,
-      to: '/regions#mchenry-cook',
+      to: '/regions/#mchenry-cook',
       cta: 'View Coverage',
       featured: false,
     },
@@ -40,7 +40,7 @@ const Services = () => {
       name: 'Cook County, IL',
       desc: "Deep knowledge of Cook County's suburban markets, from first-time starter homes to established, commuter-friendly neighborhoods.",
       Icon: CityIcon,
-      to: '/regions#mchenry-cook',
+      to: '/regions/#mchenry-cook',
       cta: 'View Coverage',
       featured: false,
     },
@@ -151,7 +151,7 @@ const Services = () => {
                 </p>
               </div>
               <Link
-                to="/regions"
+                to="/regions/"
                 className="inline-flex items-center gap-2 text-primary text-xs font-bold uppercase tracking-wider hover:gap-3 transition-all"
               >
                 Explore Lake Areas <ArrowForwardIcon className="w-4 h-4" />

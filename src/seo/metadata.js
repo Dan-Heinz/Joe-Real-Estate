@@ -109,7 +109,7 @@ export const ROUTE_META = {
     title: 'Lake County IL & SE Wisconsin Communities | Joe Prindle',
     description:
       'Explore Lake County, IL (Lake Villa, Antioch, Lindenhurst, Grayslake) and SE Wisconsin (Pleasant Prairie, Kenosha, Twin Lakes, Lake Geneva) areas served.',
-    canonical: `${SITE_URL}/regions`,
+    canonical: `${SITE_URL}/regions/`,
     robots: 'index, follow',
     ogType: 'website',
     ogImage: OG_IMAGE_URL,
@@ -129,7 +129,7 @@ export const ROUTE_META = {
             '@type': 'ListItem',
             position: 2,
             name: 'Areas Served',
-            item: `${SITE_URL}/regions`,
+            item: `${SITE_URL}/regions/`,
           },
         ],
       },

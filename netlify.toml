@@ -3,6 +3,12 @@
   publish = "dist"
 
 [[redirects]]
+  from = "http://joeprindlerealestate.com/*"
+  to = "https://www.joeprindlerealestate.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "https://joeprindlerealestate.com/*"
   to = "https://www.joeprindlerealestate.com/:splat"
   status = 301
