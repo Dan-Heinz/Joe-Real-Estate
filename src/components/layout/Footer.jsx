@@ -34,7 +34,7 @@ const Footer = () => {
           {/* Social Icons — Joe Prindle Real Estate */}
           <div className="flex gap-4 items-center pt-1">
             <a
-              className="text-primary hover:opacity-75 transition-opacity"
+              className="inline-flex items-center justify-center p-2 -m-2 text-primary hover:opacity-75 transition-opacity"
               href="https://www.facebook.com/joe.prindle1/"
               target="_blank"
               rel="noopener noreferrer"
@@ -46,7 +46,7 @@ const Footer = () => {
             </a>
 
             <a
-              className="text-primary hover:opacity-75 transition-opacity"
+              className="inline-flex items-center justify-center p-2 -m-2 text-primary hover:opacity-75 transition-opacity"
               href="https://www.instagram.com/joeprindle1/"
               target="_blank"
               rel="noopener noreferrer"
@@ -60,7 +60,7 @@ const Footer = () => {
             </a>
 
             <a
-              className="text-primary hover:opacity-75 transition-opacity"
+              className="inline-flex items-center justify-center p-2 -m-2 text-primary hover:opacity-75 transition-opacity"
               href="https://x.com/JoePrindle1"
               target="_blank"
               rel="noopener noreferrer"
@@ -72,7 +72,7 @@ const Footer = () => {
             </a>
 
             <a
-              className="text-primary hover:opacity-75 transition-opacity"
+              className="inline-flex items-center justify-center p-2 -m-2 text-primary hover:opacity-75 transition-opacity"
               href="https://www.linkedin.com/in/joeprindlehomes"
               target="_blank"
               rel="noopener noreferrer"
@@ -140,10 +140,10 @@ const Footer = () => {
 
       <div className="px-8 md:px-12 py-8 border-t border-primary/5 max-w-7xl mx-auto text-center md:text-left">
         <p className="text-xs text-on-surface/60 font-label">
-          &copy; <span id="year">{new Date().getFullYear()}</span> Joe Prindle Real Estate. All rights reserved.
+          &copy; <span id="year" suppressHydrationWarning>{new Date().getFullYear()}</span> Joe Prindle Real Estate. All rights reserved.
         </p>
         <p className="text-xs text-on-surface/50 font-label mt-2">
-          REALTOR&reg; | IL License # 475.172530 | WI License # 88119 - 94 | Brokerage: HomeSmart Connect
+          REALTOR&reg; | IL License # 475.172530 | WI License # 88119 - 94 | Brokerage: HomeSmart Connect &mdash; Libertyville, IL 60048
         </p>
       </div>
     </footer>

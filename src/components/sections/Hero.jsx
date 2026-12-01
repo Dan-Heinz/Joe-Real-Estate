@@ -9,11 +9,11 @@ const Hero = () => {
       <section className="relative min-h-[72vh] flex items-center pt-28 pb-16 overflow-hidden">
         <div className="absolute inset-0 z-0">
           <img
-            className="w-full h-full object-cover"
+            className="w-full h-full object-cover object-[70%_center] md:object-center"
             alt="Lakeside home with stone exterior and warm illuminated windows surrounded by evergreen trees in the Lake County Illinois and Southeast Wisconsin region"
             src="/images/hero-estate.webp"
-            width="512"
-            height="512"
+            width="1376"
+            height="768"
             fetchPriority="high"
             decoding="sync"
           />

@@ -1,5 +1,10 @@
 import { useEffect } from 'react';
-import { ROUTE_META } from './metadata';
+import {
+  ROUTE_META,
+  OG_IMAGE_WIDTH,
+  OG_IMAGE_HEIGHT,
+  OG_IMAGE_ALT,
+} from './metadata';
 
 function upsertMeta(attrName, attrValue, content) {
   let tag = document.head.querySelector(`meta[${attrName}="${attrValue}"]`);
@@ -27,6 +32,9 @@ export function usePageMeta(routeKey) {
       upsertMeta('property', 'og:url', meta.canonical);
     }
     upsertMeta('property', 'og:image', meta.ogImage);
+    upsertMeta('property', 'og:image:width', String(OG_IMAGE_WIDTH));
+    upsertMeta('property', 'og:image:height', String(OG_IMAGE_HEIGHT));
+    upsertMeta('property', 'og:image:alt', OG_IMAGE_ALT);
     upsertMeta('property', 'og:site_name', 'Joe Prindle Real Estate');
     upsertMeta('property', 'og:locale', 'en_US');
 
@@ -35,6 +43,7 @@ export function usePageMeta(routeKey) {
     upsertMeta('name', 'twitter:title', meta.title);
     upsertMeta('name', 'twitter:description', meta.description);
     upsertMeta('name', 'twitter:image', meta.ogImage);
+    upsertMeta('name', 'twitter:image:alt', OG_IMAGE_ALT);
 
     // Canonical
     const existingCanon = document.head.querySelector('link[rel="canonical"]');
@@ -50,17 +59,24 @@ export function usePageMeta(routeKey) {
       existingCanon.remove();
     }
 
-    // JSON-LD structured data
-    document.head
-      .querySelectorAll('script[data-seo-jsonld="true"]')
-      .forEach((node) => node.remove());
+    // JSON-LD structured data (skip DOM rewrite if SSR scripts already match)
+    const desiredJson = (meta.jsonLd || []).map((schema) => JSON.stringify(schema));
+    const existingScripts = Array.from(
+      document.head.querySelectorAll('script[data-seo-jsonld="true"]')
+    );
+    const alreadyMatches =
+      existingScripts.length === desiredJson.length &&
+      existingScripts.every((node, i) => node.textContent === desiredJson[i]);
 
-    (meta.jsonLd || []).forEach((schema) => {
-      const script = document.createElement('script');
-      script.type = 'application/ld+json';
-      script.setAttribute('data-seo-jsonld', 'true');
-      script.textContent = JSON.stringify(schema);
-      document.head.appendChild(script);
-    });
+    if (!alreadyMatches) {
+      existingScripts.forEach((node) => node.remove());
+      desiredJson.forEach((jsonStr) => {
+        const script = document.createElement('script');
+        script.type = 'application/ld+json';
+        script.setAttribute('data-seo-jsonld', 'true');
+        script.textContent = jsonStr;
+        document.head.appendChild(script);
+      });
+    }
   }, [routeKey]);
 }

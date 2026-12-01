@@ -1,7 +1,12 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
-import { ROUTE_META } from '../src/seo/metadata.js';
+import {
+  ROUTE_META,
+  OG_IMAGE_WIDTH,
+  OG_IMAGE_HEIGHT,
+  OG_IMAGE_ALT,
+} from '../src/seo/metadata.js';
 
 const rootDir = process.cwd();
 const distDir = path.join(rootDir, 'dist');
@@ -42,12 +47,16 @@ function buildSeoHead(meta, route) {
     `    <meta property="og:type" content="${escapeHtml(meta.ogType || 'website')}" />`,
     meta.canonical ? `    <meta property="og:url" content="${escapeHtml(meta.canonical)}" />` : '',
     `    <meta property="og:image" content="${escapeHtml(meta.ogImage)}" />`,
+    `    <meta property="og:image:width" content="${OG_IMAGE_WIDTH}" />`,
+    `    <meta property="og:image:height" content="${OG_IMAGE_HEIGHT}" />`,
+    `    <meta property="og:image:alt" content="${escapeHtml(OG_IMAGE_ALT)}" />`,
     `    <meta property="og:site_name" content="Joe Prindle Real Estate" />`,
     `    <meta property="og:locale" content="en_US" />`,
     `    <meta name="twitter:card" content="summary_large_image" />`,
     `    <meta name="twitter:title" content="${escapeHtml(meta.title)}" />`,
     `    <meta name="twitter:description" content="${escapeHtml(meta.description)}" />`,
     `    <meta name="twitter:image" content="${escapeHtml(meta.ogImage)}" />`,
+    `    <meta name="twitter:image:alt" content="${escapeHtml(OG_IMAGE_ALT)}" />`,
     jsonLdTags,
   ]
     .filter(Boolean)
